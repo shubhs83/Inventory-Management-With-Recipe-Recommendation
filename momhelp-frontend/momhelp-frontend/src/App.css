@@ -1,0 +1,60 @@
+/* Choose Me Module Styles */
+.hover-shadow {
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.hover-shadow:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.hover-lift {
+  transition: transform 0.2s;
+}
+
+.hover-lift:hover {
+  transform: translateY(-3px);
+}
+
+.recipe-instructions {
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.step-indicator .badge {
+  width: 30px;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+/* Print styles for recipe */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  
+  .recipe-instructions {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+}
+
+/* Custom card borders */
+.border-success {
+  border-color: #28a745 !important;
+}
+
+.border-warning {
+  border-color: #ffc107 !important;
+}
+
+.border-primary {
+  border-color: #007bff !important;
+}

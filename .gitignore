@@ -1,0 +1,14 @@
+# Eclipse
+.metadata/
+
+# Java / Spring Boot
+target/
+*.log
+.classpath
+.project
+.settings/
+
+# React
+node_modules/
+build/
+.env
